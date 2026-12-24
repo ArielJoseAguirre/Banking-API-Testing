@@ -1,6 +1,7 @@
 {
   "name": "banking-api-testing",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -9,5 +10,8 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
 }
