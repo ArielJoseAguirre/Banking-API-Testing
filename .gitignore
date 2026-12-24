@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Resultados de pruebas
+test-results/
+playwright-report/
+coverage/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
